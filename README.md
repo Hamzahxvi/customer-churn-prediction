@@ -6,6 +6,9 @@
 [![XGBoost](https://img.shields.io/badge/XGBoost-1.7+-green)](https://xgboost.readthedocs.io/)
 [![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-yellow)](https://powerbi.microsoft.com/)
 [![SHAP](https://img.shields.io/badge/SHAP-Explainable_AI-red)](https://shap.readthedocs.io/)
+<br>
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1pMyJzjuztotXGlfNsE6_Tq4HgOAiTYrZ) **EDA Notebook**
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/12DOZ7yX3ypWBJxTRqZqzSdUYc5xNouQv) **Modeling Notebook**
 
 ---
 
@@ -61,6 +64,12 @@ churn-project/
 | **Strongest churn driver** | Contract type -- month-to-month customers churn at **42.7%** vs. **2.8%** for two-year contracts |
 | **Revenue at risk** | $139,000/month, >80% from month-to-month subscribers |
 | **Service stickiness** | Customers with 5-6 add-on services churn at 15% vs. 35% for those with 0-1 services |
+
+### Dashboard Preview
+
+![Overview](5_evaluation/dashboard_overview.png)
+![Segmentation](5_evaluation/dashboard_segmentation.png)
+![Drivers](5_evaluation/dashboard_drivers.png)
 
 ---
 
