@@ -1,0 +1,18 @@
+Power BI Dashboard Link: https://app.powerbi.com/ (placeholder - replace with your published dashboard URL)
+
+Dashboard Features:
+- Overview page: Churn rate KPI cards, total customers, revenue at risk
+- Segmentation page: Churn by contract type, tenure group, monthly charges bracket
+- Cohort analysis: Retention curves by contract type (survival analysis)
+- Drivers page: Churn rate by categorical features (services, payment, demographics)
+- Predictions page: Risk scores by customer segment, top risk customers table
+- Revenue page: Revenue at risk by segment, projected savings from retention
+
+Instructions:
+1. Import the cleaned dataset (output from Phase 3 pipeline) into Power BI Desktop
+2. Build visuals based on the EDA notebook findings
+3. Publish to Power BI Service
+4. Update this file with the public embed link
+
+Dataset connection: The Excel/CSV export from the feature_engineering.py pipeline
+can be loaded directly into Power BI.
